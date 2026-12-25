@@ -1,6 +1,10 @@
-### Hi there 👋
+### Full-Stack Engineer
 
-🌱 As a full-stack developer, I have expertise in front-end and back-end development technologies. My skill set includes proficiency in HTML5, CSS3, JavaScript, TypeScript, React, Vue3, Node.js, Java, Spring, Golang, Rust, and various databases such as MongoDB, MySQL, and PostgreSQL. I have a strong understanding of software development methodologies and have a proven track record of delivering high-quality, scalable, and efficient applications. With excellent problem-solving skills and attention to detail, I can rapidly adapt to new technologies and projects. I am passionate about creating user-friendly and visually appealing web applications that meet business requirements and deliver a great user experience.
+I design, build, and operate web and mobile applications. I work directly with stakeholders to translate business requirements into user flows, interface designs, and system architecture. I take responsibility for delivery through testing, deployment, and ongoing production support.
+
+I build web interfaces with TypeScript, React, and Astro, and native iOS apps with Swift and SwiftUI. On the back end, I design APIs and data models, build services with Java and Spring Boot, and deploy serverless applications on Cloudflare Workers. I automate testing and releases through CI/CD.
+
+I integrate AI into applications using document recognition, retrieval-augmented generation, and tool calling. I also build AI agent harnesses that manage context, coordinate tasks across agents, and verify changes through automated tests and code review.
 
 [![trophy](https://trophy.ryglcloud.net/?username=elton&theme=onedark&no-frame=true&margin-w=10)](https://github.com/ryo-ma/github-profile-trophy)
 
