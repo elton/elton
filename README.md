@@ -5,13 +5,9 @@
 [![trophy](https://github-profile-trophy.vercel.app/?username=elton&theme=onedark&no-frame=true&margin-w=10)](https://github.com/ryo-ma/github-profile-trophy)
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-2%2C902%20hrs%2034%20mins-blue?style=flat)
+![Profile Views](http://img.shields.io/badge/Profile%20Views-52-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-790%20hrs%209%20mins-blue?style=flat)
-
-![Profile Views](http://img.shields.io/badge/Profile%20Views-24-blue?style=flat)
-
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-8.72%20million%20lines%20of%20code-blue?style=flat)
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-10.39%20million%20lines%20of%20code-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
@@ -28,21 +24,21 @@
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                2570 commits        ███████░░░░░░░░░░░░░░░░░░   27.62 % 
-🌆 Daytime                4051 commits        ███████████░░░░░░░░░░░░░░   43.54 % 
-🌃 Evening                2457 commits        ███████░░░░░░░░░░░░░░░░░░   26.41 % 
-🌙 Night                  227 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   02.44 % 
+🌞 Morning                3637 commits        ███████░░░░░░░░░░░░░░░░░░   27.96 % 
+🌆 Daytime                5600 commits        ███████████░░░░░░░░░░░░░░   43.05 % 
+🌃 Evening                3344 commits        ██████░░░░░░░░░░░░░░░░░░░   25.71 % 
+🌙 Night                  426 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   03.28 % 
 ```
-📅 **I'm Most Productive on Monday** 
+📅 **I'm Most Productive on Tuesday** 
 
 ```text
-Monday                   1788 commits        █████░░░░░░░░░░░░░░░░░░░░   19.22 % 
-Tuesday                  1738 commits        █████░░░░░░░░░░░░░░░░░░░░   18.68 % 
-Wednesday                1506 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.18 % 
-Thursday                 1408 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.13 % 
-Friday                   1160 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.47 % 
-Saturday                 709 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   07.62 % 
-Sunday                   996 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.70 % 
+Monday                   2185 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.80 % 
+Tuesday                  2516 commits        █████░░░░░░░░░░░░░░░░░░░░   19.34 % 
+Wednesday                2099 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.14 % 
+Thursday                 2252 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.31 % 
+Friday                   1759 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.52 % 
+Saturday                 889 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   06.83 % 
+Sunday                   1307 commits        ███░░░░░░░░░░░░░░░░░░░░░░   10.05 % 
 ```
 
 
@@ -52,59 +48,62 @@ Sunday                   996 commits         ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-TypeScript               9 hrs 21 mins       ██████████░░░░░░░░░░░░░░░   39.17 % 
-Astro                    4 hrs 59 mins       █████░░░░░░░░░░░░░░░░░░░░   20.93 % 
-Markdown                 2 hrs 45 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.57 % 
-JSON                     1 hr 20 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.65 % 
-XML                      1 hr 3 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   04.43 % 
+Other                    2 hrs 33 mins       █████████████░░░░░░░░░░░░   52.95 % 
+Markdown                 48 mins             ████░░░░░░░░░░░░░░░░░░░░░   16.78 % 
+YAML                     20 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.02 % 
+Swift                    20 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.02 % 
+TOML                     12 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.33 % 
 
 🔥 Editors: 
-Claude Code              23 hrs 1 min        ████████████████████████░   96.40 % 
-IntelliJ IDEA            39 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.74 % 
-VS Code                  12 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.86 % 
+VS Code                  2 hrs 21 mins       ████████████░░░░░░░░░░░░░   49.07 % 
+Claude Code              2 hrs 18 mins       ████████████░░░░░░░░░░░░░   47.72 % 
+Codex Vscode             9 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.21 % 
 
 🐱‍💻 Projects: 
-ut-match.com             17 hrs 13 mins      ██████████████████░░░░░░░   72.10 % 
-promichi-be              2 hrs 29 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.45 % 
-promichi                 1 hr                █░░░░░░░░░░░░░░░░░░░░░░░░   04.22 % 
-eltonzheng.me            1 hr                █░░░░░░░░░░░░░░░░░░░░░░░░   04.22 % 
-promichi-fe-react        37 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.63 % 
+apps                     2 hrs 21 mins       ████████████░░░░░░░░░░░░░   48.88 % 
+togopet-be               45 mins             ████░░░░░░░░░░░░░░░░░░░░░   15.61 % 
+eltonzheng.me            33 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.47 % 
+pitakei                  27 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.64 % 
+togopet-app              17 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.21 % 
 
 💻 Operating System: 
-Mac                      23 hrs 52 mins      █████████████████████████   100.00 % 
+Mac                      4 hrs 49 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 23 hrs 36 mins (98.84%)
+⏱ AI Coding Time: 4 hrs 47 mins (99.42%)
 
-✍️ 15,032 lines written by AI, 0 lines written by hand (100.0% AI-written)
+✍️ 2,537 lines written by AI, 1 lines written by hand (99.96% AI-written)
 
-🔤 14,449,374 Input Tokens, 3,379,213 Output Tokens
+🔤 4,803,329 Input Tokens, 893,488 Output Tokens
 
-💵 $328.75 Estimated AI Cost This Week
+💵 $204.14 Estimated AI Cost This Week
 
-🧠 63 AI Sessions, 410 AI Prompts
+🧠 28 AI Sessions, 63 AI Prompts
 
-Opus                     17,776 lines        █████████████████████████   100.00 % 
-Sonnet                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+Fable                    2,052 lines         ████████████████████░░░░░   80.34 % 
+Sonnet                   487 lines           █████░░░░░░░░░░░░░░░░░░░░   19.07 % 
+Opus                     15 lines            ░░░░░░░░░░░░░░░░░░░░░░░░░   00.59 % 
+GPT                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+Haiku                    0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 100.0% of written lines came from AI
-📄 Detailed Prompter — average 1,388 characters per prompt
-🔁 Iterative Prompter — average 7 prompts per session
-🚀 High AI Trust — 0.01% of changed lines were hand-edited
+🤖 AI-Driven — 99.96% of written lines came from AI
+📚 Verbose Prompter — average 2,517 characters per prompt
+🔁 Iterative Prompter — average 2 prompts per session
+🚀 High AI Trust — 0.12% of changed lines were hand-edited
 ```
 
 **I Mostly Code in JavaScript** 
 
 ```text
-Rust                     25 repos            ████░░░░░░░░░░░░░░░░░░░░░   17.61 % 
-TypeScript               16 repos            ███░░░░░░░░░░░░░░░░░░░░░░   11.27 % 
-Python                   8 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   05.63 % 
-Kotlin                   3 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   02.11 % 
-Swift                    1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.70 % 
+TypeScript               19 repos            ███░░░░░░░░░░░░░░░░░░░░░░   12.50 % 
+HTML                     6 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   03.95 % 
+Astro                    5 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   03.29 % 
+Swift                    3 repos             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.97 % 
+GDScript                 1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.66 % 
 ```
 
 
@@ -114,7 +113,7 @@ Swift                    1 repo              ░░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/elton/elton/main/assets/bar_graph.png)
 
 
- Last Updated on 01/11/2026 20:07:05 UTC
+ Last Updated on 25/12/2026 23:31:14 UTC
 <!--END_SECTION:waka-->
 
 <!--
