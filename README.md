@@ -5,9 +5,13 @@
 [![trophy](https://trophy.ryglcloud.net/?username=elton&theme=onedark&no-frame=true&margin-w=10)](https://github.com/ryo-ma/github-profile-trophy)
 
 <!--START_SECTION:waka-->
+![Code Time](http://img.shields.io/badge/Code%20Time-3%2C361%20hrs%2042%20mins-blue?style=flat)
+
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-1%2C350%20hrs%2029%20mins-blue?style=flat)
+
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-52-blue?style=flat)
 
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-10.39%20million%20lines%20of%20code-blue?style=flat)
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-8.44%20million%20lines%20of%20code-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
@@ -24,21 +28,21 @@
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                3052 commits        ██████░░░░░░░░░░░░░░░░░░░   23.46 % 
-🌆 Daytime                5335 commits        ██████████░░░░░░░░░░░░░░░   41.01 % 
-🌃 Evening                3933 commits        ████████░░░░░░░░░░░░░░░░░   30.24 % 
-🌙 Night                  688 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   05.29 % 
+🌞 Morning                3049 commits        ██████░░░░░░░░░░░░░░░░░░░   23.54 % 
+🌆 Daytime                5303 commits        ██████████░░░░░░░░░░░░░░░   40.94 % 
+🌃 Evening                3912 commits        ████████░░░░░░░░░░░░░░░░░   30.20 % 
+🌙 Night                  688 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   05.31 % 
 ```
 📅 **I'm Most Productive on Tuesday** 
 
 ```text
-Monday                   2173 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.71 % 
-Tuesday                  2508 commits        █████░░░░░░░░░░░░░░░░░░░░   19.28 % 
-Wednesday                2062 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.85 % 
-Thursday                 2268 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.44 % 
-Friday                   1738 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.36 % 
-Saturday                 939 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   07.22 % 
-Sunday                   1320 commits        ███░░░░░░░░░░░░░░░░░░░░░░   10.15 % 
+Monday                   2173 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.78 % 
+Tuesday                  2471 commits        █████░░░░░░░░░░░░░░░░░░░░   19.08 % 
+Wednesday                2062 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.92 % 
+Thursday                 2268 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.51 % 
+Friday                   1738 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.42 % 
+Saturday                 920 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   07.10 % 
+Sunday                   1320 commits        ███░░░░░░░░░░░░░░░░░░░░░░   10.19 % 
 ```
 
 
@@ -113,7 +117,7 @@ GDScript                 1 repo              ░░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/elton/elton/main/assets/bar_graph.png)
 
 
- Last Updated on 25/12/2026 23:48:53 UTC
+ Last Updated on 25/12/2026 23:55:52 UTC
 <!--END_SECTION:waka-->
 
 <!--
