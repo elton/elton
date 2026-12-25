@@ -1,8 +1,8 @@
 ### Full-Stack Engineer
 
-I independently design, develop, and operate web and mobile applications. I turn business requirements into user flows and interface prototypes, design the system architecture, and write the code across the stack. I also manage production deployments, monitor performance, and resolve issues after launch.
+I independently design, develop, and operate web and mobile applications. I turn business requirements into user flows and interface prototypes, design the system architecture, and write the code across the stack. I also manage production deployments, monitor performance, and resolve post-launch issues.
 
-I build web interfaces with TypeScript, React, and Astro, and native iOS apps with Swift and SwiftUI. On the back end, I design APIs and data models, build services with Java and Spring Boot, and deploy serverless applications on Cloudflare Workers. I automate testing and releases through CI/CD.
+I build web interfaces with TypeScript, React, and Astro, and native iOS apps with Swift and SwiftUI. On the backend, I design APIs and data models, build services in Java with Spring Boot, and deploy serverless applications on Cloudflare Workers. I automate testing and releases through CI/CD.
 
 I integrate AI into applications using document recognition, retrieval-augmented generation, and tool calling. I also build AI agent harnesses that manage context, coordinate tasks across agents, and verify changes through automated tests and code review.
 
