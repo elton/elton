@@ -1,6 +1,6 @@
 ### Full-Stack Engineer
 
-I design, build, and operate web and mobile applications. I work directly with stakeholders to translate business requirements into user flows, interface designs, and system architecture. I take responsibility for delivery through testing, deployment, and ongoing production support.
+I independently design, develop, and operate web and mobile applications. I turn business requirements into user flows and interface prototypes, design the system architecture, and write the code across the stack. I also manage production deployments, monitor performance, and resolve issues after launch.
 
 I build web interfaces with TypeScript, React, and Astro, and native iOS apps with Swift and SwiftUI. On the back end, I design APIs and data models, build services with Java and Spring Boot, and deploy serverless applications on Cloudflare Workers. I automate testing and releases through CI/CD.
 
