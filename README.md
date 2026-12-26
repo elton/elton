@@ -21,7 +21,7 @@ I integrate AI into applications using document recognition, retrieval-augmented
 
 > 📦 3.4 MB Used in GitHub's Storage 
  > 
-> 🏆 5,190 Contributions in the Year 2026
+> 🏆 5,191 Contributions in the Year 2026
  > 
 > 💼 Opted to Hire
  > 
@@ -34,8 +34,8 @@ I integrate AI into applications using document recognition, retrieval-augmented
 ```text
 🌞 Morning                3052 commits        ██████░░░░░░░░░░░░░░░░░░░   23.56 % 
 🌆 Daytime                5303 commits        ██████████░░░░░░░░░░░░░░░   40.93 % 
-🌃 Evening                3912 commits        ████████░░░░░░░░░░░░░░░░░   30.20 % 
-🌙 Night                  688 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   05.31 % 
+🌃 Evening                3912 commits        ████████░░░░░░░░░░░░░░░░░   30.19 % 
+🌙 Night                  689 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   05.32 % 
 ```
 📅 **I'm Most Productive on Tuesday** 
 
@@ -44,9 +44,9 @@ Monday                   2173 commits        ████░░░░░░░�
 Tuesday                  2471 commits        █████░░░░░░░░░░░░░░░░░░░░   19.07 % 
 Wednesday                2062 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.92 % 
 Thursday                 2268 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.51 % 
-Friday                   1738 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.42 % 
+Friday                   1738 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.41 % 
 Saturday                 923 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   07.12 % 
-Sunday                   1320 commits        ███░░░░░░░░░░░░░░░░░░░░░░   10.19 % 
+Sunday                   1321 commits        ███░░░░░░░░░░░░░░░░░░░░░░   10.20 % 
 ```
 
 
@@ -56,52 +56,47 @@ Sunday                   1320 commits        ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Tokyo
 
 💬 Programming Languages: 
-Other                    5 hrs 12 mins       ████████████░░░░░░░░░░░░░   48.54 % 
-Markdown                 1 hr 12 mins        ███░░░░░░░░░░░░░░░░░░░░░░   11.20 % 
-JavaScript               1 hr 7 mins         ███░░░░░░░░░░░░░░░░░░░░░░   10.43 % 
-YAML                     59 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.26 % 
-Git Config               42 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.56 % 
+Other                    4 hrs 53 mins       ███████████████░░░░░░░░░░   61.08 % 
+JavaScript               1 hr 4 mins         ███░░░░░░░░░░░░░░░░░░░░░░   13.47 % 
+Git Config               42 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.78 % 
+YAML                     39 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.18 % 
+Markdown                 23 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.90 % 
 
 🔥 Editors: 
-VS Code                  7 hrs 55 mins       ██████████████████░░░░░░░   73.74 % 
-Claude Code              2 hrs 39 mins       ██████░░░░░░░░░░░░░░░░░░░   24.82 % 
-Codex Vscode             9 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.44 % 
+VS Code                  7 hrs 51 mins       █████████████████████████   98.07 % 
+Codex Vscode             9 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.93 % 
 
 🐱‍💻 Projects: 
-apps                     2 hrs 31 mins       ██████░░░░░░░░░░░░░░░░░░░   23.47 % 
-honoka-kango             1 hr 47 mins        ████░░░░░░░░░░░░░░░░░░░░░   16.62 % 
-utouch-official-new      1 hr 46 mins        ████░░░░░░░░░░░░░░░░░░░░░   16.51 % 
-pitakei                  1 hr 24 mins        ███░░░░░░░░░░░░░░░░░░░░░░   13.11 % 
-eltonzheng.me            53 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.32 % 
+apps                     2 hrs 10 mins       ███████░░░░░░░░░░░░░░░░░░   27.15 % 
+honoka-kango             1 hr 47 mins        ██████░░░░░░░░░░░░░░░░░░░   22.25 % 
+utouch-official-new      1 hr 46 mins        ██████░░░░░░░░░░░░░░░░░░░   22.11 % 
+websites                 50 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.42 % 
+pitakei                  33 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.05 % 
 
 💻 Operating System: 
-Mac                      10 hrs 44 mins      █████████████████████████   100.00 % 
+Mac                      8 hrs 1 min         █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 10 hrs 42 mins (99.74%)
+⏱ AI Coding Time: 7 hrs 59 mins (99.68%)
 
-✍️ 5,324 lines written by AI, 1 lines written by hand (99.98% AI-written)
+✍️ 94 lines written by AI, 1 lines written by hand (98.95% AI-written)
 
-🔤 8,135,597 Input Tokens, 1,712,544 Output Tokens
+🔤 4,765,387 Input Tokens, 674,367 Output Tokens
 
-💵 $315.22 Estimated AI Cost This Week
+💵 $257.22 Estimated AI Cost This Week
 
-🧠 61 AI Sessions, 168 AI Prompts
+🧠 51 AI Sessions, 125 AI Prompts
 
-Sonnet                   3,187 lines         ███████████████░░░░░░░░░░   59.59 % 
-Fable                    2,052 lines         ██████████░░░░░░░░░░░░░░░   38.37 % 
-GPT                      94 lines            ░░░░░░░░░░░░░░░░░░░░░░░░░   01.76 % 
-Opus                     15 lines            ░░░░░░░░░░░░░░░░░░░░░░░░░   00.28 % 
-Haiku                    0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+GPT                      94 lines            █████████████████████████   100.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 99.98% of written lines came from AI
-📚 Verbose Prompter — average 3,857 characters per prompt
-🔁 Iterative Prompter — average 3 prompts per session
-🚀 High AI Trust — 0.06% of changed lines were hand-edited
+🤖 AI-Driven — 98.95% of written lines came from AI
+📚 Verbose Prompter — average 4,674 characters per prompt
+🔁 Iterative Prompter — average 2 prompts per session
+🚀 High AI Trust — 3.09% of changed lines were hand-edited
 ```
 
 **I Mostly Code in JavaScript** 
@@ -121,7 +116,7 @@ GDScript                 1 repo              ░░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/elton/elton/main/assets/bar_graph.png)
 
 
- Last Updated on 26/12/2026 15:34:30 UTC
+ Last Updated on 26/12/2026 19:57:26 UTC
 <!--END_SECTION:waka-->
 
 <!--
