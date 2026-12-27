@@ -56,47 +56,47 @@ Sunday                   1337 commits        ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Tokyo
 
 💬 Programming Languages: 
-Other                    4 hrs 53 mins       ███████████████░░░░░░░░░░   61.08 % 
-JavaScript               1 hr 4 mins         ███░░░░░░░░░░░░░░░░░░░░░░   13.47 % 
-Git Config               42 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.78 % 
-YAML                     39 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.18 % 
-Markdown                 23 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.90 % 
+Other                    4 hrs 20 mins       ███████████████░░░░░░░░░░   58.59 % 
+JavaScript               1 hr 4 mins         ████░░░░░░░░░░░░░░░░░░░░░   14.61 % 
+Git Config               42 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.52 % 
+YAML                     39 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.87 % 
+Markdown                 20 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.61 % 
 
 🔥 Editors: 
-VS Code                  7 hrs 51 mins       █████████████████████████   98.07 % 
-Codex Vscode             9 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.93 % 
+VS Code                  7 hrs 14 mins       ████████████████████████░   97.90 % 
+Codex Vscode             9 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.10 % 
 
 🐱‍💻 Projects: 
-apps                     2 hrs 10 mins       ███████░░░░░░░░░░░░░░░░░░   27.15 % 
-honoka-kango             1 hr 47 mins        ██████░░░░░░░░░░░░░░░░░░░   22.25 % 
-utouch-official-new      1 hr 46 mins        ██████░░░░░░░░░░░░░░░░░░░   22.11 % 
-websites                 50 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.42 % 
-pitakei                  33 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.05 % 
+apps                     2 hrs 10 mins       ███████░░░░░░░░░░░░░░░░░░   29.44 % 
+honoka-kango             1 hr 47 mins        ██████░░░░░░░░░░░░░░░░░░░   24.13 % 
+utouch-official-new      1 hr 46 mins        ██████░░░░░░░░░░░░░░░░░░░   23.97 % 
+websites                 50 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.30 % 
+eltonzheng.me            20 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.61 % 
 
 💻 Operating System: 
-Mac                      8 hrs 1 min         █████████████████████████   100.00 % 
+Mac                      7 hrs 23 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 7 hrs 59 mins (99.68%)
+⏱ AI Coding Time: 7 hrs 22 mins (99.65%)
 
-✍️ 94 lines written by AI, 1 lines written by hand (98.95% AI-written)
+✍️ 93 lines written by AI, 1 lines written by hand (98.94% AI-written)
 
-🔤 4,765,387 Input Tokens, 674,367 Output Tokens
+🔤 4,349,356 Input Tokens, 623,886 Output Tokens
 
-💵 $257.22 Estimated AI Cost This Week
+💵 $240.97 Estimated AI Cost This Week
 
-🧠 51 AI Sessions, 125 AI Prompts
+🧠 45 AI Sessions, 112 AI Prompts
 
-GPT                      94 lines            █████████████████████████   100.00 % 
+GPT                      93 lines            █████████████████████████   100.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 98.95% of written lines came from AI
-📚 Verbose Prompter — average 4,674 characters per prompt
+🤖 AI-Driven — 98.94% of written lines came from AI
+📚 Verbose Prompter — average 4,412 characters per prompt
 🔁 Iterative Prompter — average 2 prompts per session
-🚀 High AI Trust — 3.09% of changed lines were hand-edited
+🚀 High AI Trust — 3.12% of changed lines were hand-edited
 ```
 
 **I Mostly Code in JavaScript** 
@@ -116,7 +116,7 @@ GDScript                 1 repo              ░░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/elton/elton/main/assets/bar_graph.png)
 
 
- Last Updated on 27/12/2026 17:21:10 UTC
+ Last Updated on 27/12/2026 21:52:38 UTC
 <!--END_SECTION:waka-->
 
 <!--
