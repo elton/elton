@@ -56,46 +56,42 @@ Sunday                   1339 commits        ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Tokyo
 
 💬 Programming Languages: 
-Other                    2 hrs 30 mins       ███████████████░░░░░░░░░░   60.72 % 
-JavaScript               1 hr 4 mins         ███████░░░░░░░░░░░░░░░░░░   26.14 % 
-Markdown                 20 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.25 % 
-TOML                     12 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.90 % 
+Other                    2 hrs 18 mins       ███████████████████████░░   91.95 % 
+TOML                     12 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.05 % 
 
 🔥 Editors: 
-VS Code                  3 hrs 58 mins       ████████████████████████░   96.25 % 
-Codex Vscode             9 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.75 % 
+VS Code                  2 hrs 21 mins       ███████████████████████░░   93.84 % 
+Codex Vscode             9 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   06.16 % 
 
 🐱‍💻 Projects: 
-apps                     2 hrs 10 mins       █████████████░░░░░░░░░░░░   52.67 % 
-honoka-kango             1 hr 4 mins         ███████░░░░░░░░░░░░░░░░░░   26.14 % 
-eltonzheng.me            20 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.25 % 
-websites                 19 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.05 % 
-togopet-be               12 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.90 % 
+apps                     2 hrs               ████████████████████░░░░░   80.06 % 
+websites                 17 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.89 % 
+togopet-be               12 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.05 % 
 
 💻 Operating System: 
-Mac                      4 hrs 8 mins        █████████████████████████   100.00 % 
+Mac                      2 hrs 30 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 4 hrs 6 mins (99.38%)
+⏱ AI Coding Time: 2 hrs 29 mins (98.98%)
 
-✍️ 72 lines written by AI, 1 lines written by hand (98.63% AI-written)
+✍️ 0 lines written by AI, 1 lines written by hand (0.0% AI-written)
 
-🔤 2,994,097 Input Tokens, 468,471 Output Tokens
+🔤 2,289,234 Input Tokens, 362,241 Output Tokens
 
-💵 $195.17 Estimated AI Cost This Week
+💵 $161.01 Estimated AI Cost This Week
 
-🧠 30 AI Sessions, 61 AI Prompts
+🧠 19 AI Sessions, 24 AI Prompts
 
-GPT                      72 lines            █████████████████████████   100.00 % 
+GPT                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 98.63% of written lines came from AI
-📚 Verbose Prompter — average 4,837 characters per prompt
-🔁 Iterative Prompter — average 2 prompts per session
-🚀 High AI Trust — 4.0% of changed lines were hand-edited
+🧑‍💻 Mostly Hands-On — 0.0% of written lines came from AI
+📚 Verbose Prompter — average 4,704 characters per prompt
+🎯 One-Shot Prompter — average 1 prompts per session
+🔍 Hands-On Reviewer — 100.0% of changed lines were hand-edited
 ```
 
 **I Mostly Code in JavaScript** 
@@ -115,7 +111,7 @@ GDScript                 1 repo              ░░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/elton/elton/main/assets/bar_graph.png)
 
 
- Last Updated on 30/12/2026 16:52:25 UTC
+ Last Updated on 30/12/2026 22:44:30 UTC
 <!--END_SECTION:waka-->
 
 <!--
