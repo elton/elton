@@ -56,42 +56,22 @@ Sunday                   1339 commits        ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Tokyo
 
 💬 Programming Languages: 
-Other                    2 hrs 18 mins       ███████████████████████░░   91.95 % 
-TOML                     12 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.05 % 
+No Activity Tracked This Week
 
 🔥 Editors: 
-VS Code                  2 hrs 21 mins       ███████████████████████░░   93.84 % 
-Codex Vscode             9 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   06.16 % 
+No Activity Tracked This Week
 
 🐱‍💻 Projects: 
-apps                     2 hrs               ████████████████████░░░░░   80.06 % 
-websites                 17 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.89 % 
-togopet-be               12 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.05 % 
+No Activity Tracked This Week
 
 💻 Operating System: 
-Mac                      2 hrs 30 mins       █████████████████████████   100.00 % 
+No Activity Tracked This Week
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 2 hrs 29 mins (98.98%)
-
-✍️ 0 lines written by AI, 1 lines written by hand (0.0% AI-written)
-
-🔤 2,289,234 Input Tokens, 362,241 Output Tokens
-
-💵 $161.01 Estimated AI Cost This Week
-
-🧠 19 AI Sessions, 24 AI Prompts
-
-GPT                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
-
-🔎 AI Coding Insights:
-🧑‍💻 Mostly Hands-On — 0.0% of written lines came from AI
-📚 Verbose Prompter — average 4,704 characters per prompt
-🎯 One-Shot Prompter — average 1 prompts per session
-🔍 Hands-On Reviewer — 100.0% of changed lines were hand-edited
+No AI Coding Activity Tracked This Week
 ```
 
 **I Mostly Code in JavaScript** 
@@ -111,7 +91,7 @@ GDScript                 1 repo              ░░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/elton/elton/main/assets/bar_graph.png)
 
 
- Last Updated on 31/12/2026 11:55:48 UTC
+ Last Updated on 31/12/2026 19:27:54 UTC
 <!--END_SECTION:waka-->
 
 <!--
